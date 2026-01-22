@@ -1,0 +1,12 @@
+{
+  "num_trajectories": 5,
+  "max_steps": 50,
+  "min_steps": 2,
+  "mode": "asynchronous",
+  "sampling_frequency": 1,
+  "target_attractor_ratio": 0.5,
+  "random_initial_states": true,
+  "initial_state_policy": "transient",
+  "initial_states": null,
+  "random_seed": 42
+}

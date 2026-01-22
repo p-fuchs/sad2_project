@@ -1,0 +1,626 @@
+{
+  "nodes": [
+    {
+      "index": 0,
+      "parent_indices": [
+        1,
+        4
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "parent_indices": [
+        11,
+        3,
+        9
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false,
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "parent_indices": [
+        7,
+        10,
+        2
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            false,
+            false
+          ],
+          "output": true
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "parent_indices": [
+        3,
+        1,
+        7
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false,
+            false
+          ],
+          "output": true
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "parent_indices": [
+        6,
+        9
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "parent_indices": [],
+      "boolean_function": [
+        {
+          "input": [],
+          "output": true
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "parent_indices": [
+        4,
+        5,
+        11
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            true,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false,
+            false
+          ],
+          "output": true
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "parent_indices": [
+        3,
+        6
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "parent_indices": [
+        6,
+        2,
+        10
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            true,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false,
+            false
+          ],
+          "output": true
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "parent_indices": [
+        1,
+        7,
+        3
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            true,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false,
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "parent_indices": [
+        6
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "parent_indices": [
+        7,
+        1
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false
+          ],
+          "output": false
+        }
+      ]
+    }
+  ]
+}

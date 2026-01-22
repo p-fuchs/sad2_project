@@ -1,0 +1,605 @@
+{
+  "nodes": [
+    {
+      "index": 0,
+      "parent_indices": [
+        4,
+        12
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "parent_indices": [
+        5,
+        14,
+        3
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            true,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            false,
+            false
+          ],
+          "output": true
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "parent_indices": [
+        11
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false
+          ],
+          "output": true
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "parent_indices": [
+        10,
+        1
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "parent_indices": [
+        8,
+        9,
+        6
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            true,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            false,
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "parent_indices": [
+        5,
+        7
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "parent_indices": [
+        7
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "parent_indices": [
+        2
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "parent_indices": [
+        7
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "parent_indices": [
+        4,
+        9
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false
+          ],
+          "output": true
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "parent_indices": [
+        14,
+        9,
+        5
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            true,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false,
+            false
+          ],
+          "output": true
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "parent_indices": [
+        5
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false
+          ],
+          "output": true
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "parent_indices": [
+        11,
+        0
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "parent_indices": [
+        8
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false
+          ],
+          "output": true
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "parent_indices": [
+        10,
+        4,
+        0
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false,
+            false
+          ],
+          "output": false
+        }
+      ]
+    }
+  ]
+}

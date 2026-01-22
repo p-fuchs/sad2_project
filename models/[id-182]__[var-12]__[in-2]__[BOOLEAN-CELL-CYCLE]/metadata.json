@@ -1,0 +1,35 @@
+{
+    "id": 182,
+    "name": "BOOLEAN-CELL-CYCLE",
+    "url-publication": "http://dx.doi.org/10.1093/bioinformatics/btw457",
+    "url-model": "http://ginsim.org/node/189",
+    "keywords": [
+        "ginsim",
+        "curated",
+        "multi-valued"
+    ],
+    "variables": 12,
+    "variable-names": [
+        "v_Cdc20",
+        "v_Cdh1",
+        "v_CycA",
+        "v_CycB",
+        "v_CycE",
+        "v_E2F",
+        "v_Rb1",
+        "v_Rb2",
+        "v_Skp2",
+        "v_UbcH10",
+        "v_p27_1_b1",
+        "v_p27_2"
+    ],
+    "inputs": 2,
+    "input-names": [
+        "v_CycD",
+        "v_p27_1_b2"
+    ],
+    "output-names": [],
+    "regulations": 59,
+    "notes": "### Modifications\n\nThe model is provided without modifications.",
+    "bib": "@article{bbm-182,\n  title={Logical model specification aided by model-checking techniques: application to the mammalian cell cycle regulation},\n  author={Traynard, Pauline and Faur{\\'e}, Adrien and Fages, Fran{\\c{c}}ois and Thieffry, Denis},\n  journal={Bioinformatics},\n  volume={32},\n  number={17},\n  pages={i772--i780},\n  year={2016},\n  publisher={Oxford University Press}\n}\n"
+}

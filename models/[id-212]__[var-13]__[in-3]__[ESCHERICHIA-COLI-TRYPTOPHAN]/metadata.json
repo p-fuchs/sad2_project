@@ -1,0 +1,36 @@
+{
+    "id": 212,
+    "name": "ESCHERICHIA-COLI-TRYPTOPHAN",
+    "url-publication": "https://doi.org/10.48550/arXiv.2202.11182",
+    "url-model": "https://doi.org/10.48550/arXiv.2202.11182",
+    "keywords": [
+        "curated"
+    ],
+    "variables": 13,
+    "variable-names": [
+        "v_A",
+        "v_B",
+        "v_C",
+        "v_E",
+        "v_L",
+        "v_M_1",
+        "v_M_2",
+        "v_P",
+        "v_R",
+        "v_T",
+        "v_W",
+        "v_W_m"
+    ],
+    "inputs": 3,
+    "input-names": [
+        "v_gamma",
+        "v_omega_e",
+        "v_omega_em"
+    ],
+    "output-names": [
+        "v_E_m"
+    ],
+    "regulations": 27,
+    "notes": "### Modifications\n\nThe model is directly translated by hand from the original publication.",
+    "bib": "@article{bbm-212,\n  title={Boolean models of the transport, synthesis, and metabolism of tryptophan in Escherichia Coli},\n  author={Deal, Isadora and Macauley, Matthew and Davies, Robin},\n  journal={arXiv preprint arXiv:2202.11182},\n  year={2022}\n}\n"
+}

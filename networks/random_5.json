@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "index": 0,
+      "parent_indices": [],
+      "boolean_function": [
+        {
+          "input": [],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "parent_indices": [
+        3,
+        2
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            false
+          ],
+          "output": true
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "parent_indices": [
+        0,
+        1
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            false
+          ],
+          "output": false
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "parent_indices": [
+        4,
+        1
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            false
+          ],
+          "output": true
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "parent_indices": [
+        3,
+        2
+      ],
+      "boolean_function": [
+        {
+          "input": [
+            true,
+            true
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            true,
+            false
+          ],
+          "output": true
+        },
+        {
+          "input": [
+            false,
+            true
+          ],
+          "output": false
+        },
+        {
+          "input": [
+            false,
+            false
+          ],
+          "output": true
+        }
+      ]
+    }
+  ]
+}

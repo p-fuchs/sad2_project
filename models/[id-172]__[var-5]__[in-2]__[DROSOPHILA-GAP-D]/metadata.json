@@ -1,0 +1,29 @@
+{
+    "id": 172,
+    "name": "DROSOPHILA-GAP-D",
+    "url-publication": "http://dx.doi.org/10.1006/jtbi.2001.2335",
+    "url-model": "http://ginsim.org/node/82",
+    "keywords": [
+        "ginsim",
+        "curated",
+        "multi-valued"
+    ],
+    "variables": 5,
+    "variable-names": [
+        "v_Gt",
+        "v_Hb_b1",
+        "v_Hb_b2",
+        "v_Kr_b1"
+    ],
+    "inputs": 2,
+    "input-names": [
+        "v_Hb_b3",
+        "v_Kr_b2"
+    ],
+    "output-names": [
+        "v_Kni"
+    ],
+    "regulations": 12,
+    "notes": "### Modifications\n\nThe model is provided without modifications.",
+    "bib": "@article{bbm-172,\n  title={A logical analysis of the Drosophila gap-gene system},\n  author={S{\\'a}nchez, Lucas and Thieffry, Denis},\n  journal={Journal of theoretical Biology},\n  volume={211},\n  number={2},\n  pages={115--141},\n  year={2001},\n  publisher={Elsevier}\n}\n"
+}

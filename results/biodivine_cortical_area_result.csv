@@ -1,0 +1,2 @@
+network_id,dataset_id,mode,experiment,scoring_function,shd,precision,recall,f1,kl_divergence
+biodivine_cortical_area.json,0,synchronous,quantity_large,MDL,2,1.000000,0.857143,0.923077,0.13922389932857415

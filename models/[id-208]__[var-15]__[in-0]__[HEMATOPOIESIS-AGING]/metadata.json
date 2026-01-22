@@ -1,0 +1,34 @@
+{
+    "id": 208,
+    "name": "HEMATOPOIESIS-AGING",
+    "url-publication": "https://doi.org/10.1101/2022.02.08.479548",
+    "url-model": "https://doi.org/10.1101/2022.02.08.479548",
+    "keywords": [
+        "curated"
+    ],
+    "variables": 15,
+    "variable-names": [
+        "v_Bclaf1",
+        "v_Cebpa",
+        "v_Egr1",
+        "v_Fli1",
+        "v_Gata1",
+        "v_Gata2",
+        "v_Ikzf1",
+        "v_Junb",
+        "v_Klf1",
+        "v_Myc",
+        "v_Spi1",
+        "v_Zfpm1"
+    ],
+    "inputs": 0,
+    "input-names": [],
+    "output-names": [
+        "v_CDK46CycD",
+        "v_CIPKIP",
+        "v_Tal1"
+    ],
+    "regulations": 36,
+    "notes": "### Modifications\n\nThe model is reproduced based on the table and figure within the paper.",
+    "bib": "@article{bbm-208,\n  title={A novel Boolean network inference strategy to model early hematopoiesis aging},\n  author={L{\\'e}onard H{\\'e}rault and Mathilde Poplineau and Estelle Duprez and {\\'E}lisabeth Remy},\n  journal={Computational and Structural Biotechnology Journal},\n  year={2022},\n  volume={21},\n  pages={21 - 33},\n  url={https://api.semanticscholar.org/CorpusID:248672123}\n}"
+}
